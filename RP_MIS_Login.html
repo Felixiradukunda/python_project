@@ -1,0 +1,282 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+</head>
+
+    <style>
+        body{
+      font-family: 'Inter', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #0f2035 0%, #1e3a5f 60%, #1a2a4a 100%);
+      padding: 1.5rem;
+    }
+
+.container{
+            width:350px;
+            height:100vh;
+            background-color:white;
+            border:none;
+            border-radius: 10px;
+            margin: 20px 320px;
+            padding:20px;
+            min-width:350px;
+            min-height: 88vh;
+          
+
+
+        }
+        form input{
+outline:1px solid #d1d5db;
+width: 100%;
+padding: 10px;
+border-radius:7px;
+border:1px solid  rgba(202 199 199);
+background-color:#e8f0fe;
+margin-top: 40px;
+border: none;
+height: 30px;
+        }
+         button{
+width: 100%;
+padding: 10px;
+border-radius:7px;
+border:none;
+margin-top:20px;
+background-color: #1d385c;
+color:white;
+
+        }
+        button:hover{
+            background-color:#25497a ;
+        }
+        label{
+          color: #9ca3af;   
+         font-weight: bold;
+         position: absolute;
+         margin-top:20px;
+         font-size: 12px;
+
+
+        }
+        p{
+            color:rgba(202 199 199);
+            font-weight: bold;
+            margin-top: -20px;
+        }
+        h1,p{
+            text-align: center;
+        }
+       ul li{
+           list-style-type:none;
+          
+           font-size: 9px;
+           
+
+        }
+ 
+    .hr-1{
+        width: 45%;
+        color: #9ca3af;
+         padding-right:12px;
+         
+    }
+    .hr-2{
+        width:50%;
+        color: #9ca3af;
+        padding-left:12px;
+        
+    }
+    .lines{
+        display:flex;
+    }
+    .lines h1{
+        font-size: 12px;
+        color: #9ca3af;
+        margin-top: 15px;
+    }
+ h2{
+    color:#1d385c;
+    font-size: 0.875rem;
+    text-align:center;
+    cursor: pointer;
+
+ }
+ form h2:hover{
+    text-decoration: underline;
+    color:#1d385c;
+ }
+   .connection{
+padding-left: 2px;
+border-radius:7px;
+background: #ecfdf5; 
+color: #065f46; 
+border: 1px solid #a7f3d0;
+
+
+
+   } 
+   .connection h1{
+    font-size: 12px; 
+    margin-top: 12px; 
+   
+    
+   }
+ 
+   .pw-reqs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px 10px;
+      margin-top: 8px;
+      margin-top: 6px;
+    }
+    .pw-req {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11.5px;
+      color: #9ca3af;
+      transition: color 0.2s;
+    }
+     .application button{
+      width: 100%;
+      padding: 10px;
+      background: #ffffff;
+      color: #1e3a5f;
+      border: 1px solid #d1d5db;
+      border-radius: 10px;
+      font-size: 0.875rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+      font-family: inherit;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      margin-top:8px ;
+    }
+    .application button:hover{
+        background-color:#f3f4f6 ;
+
+
+
+    }
+    .icons{
+        margin-top: -23px;
+        margin-left: 10px;
+        color: #9ca3af;
+    }
+    span p{
+        font-size: 11px;
+        margin-top:1px;
+        margin-right:150px;
+        font-weight: 500;
+      
+       
+    }
+    .check-cards{
+        display: flex;
+        width: 100%;
+        gap: 4px;
+        
+    }
+    .card{
+        margin-top:16px;
+        width:100px;
+        height:3px;
+        background-color:#d1d5db;
+        border-radius: 20px;
+    }
+    
+    
+    h1{
+        font-size:30px ;
+    }
+  p{
+    padding-top: 10px;
+ }
+        
+</style>
+</head>
+
+<body>
+    <div class="container">
+    <form action="">
+        <h1>RP MIS</h1>
+        
+        
+        <P>Sign to access your profile</P>
+        <div class="connection">
+            <h1>Connected-you're online</h1>
+        </div>
+        <label for="email">Email addres</label>
+        <input type="Email">
+        <div class="icons">
+        
+        <!-- <i class="glyphicon glyphicon-envelope"></i> -->
+        <i class="fa-solid fa-envelope"></i>
+        </div>
+        <label for="password">Password</label>
+        
+        <input type="password">
+        <div class="icons">
+        <!-- <i class="glyphicon glyphicon-lock"></i> -->
+        <i class="fa-solid fa-lock"></i>
+         
+       
+        
+        </div>
+        <div class="check-cards">
+            <div class="card"></div>
+            <div class="card"></div>
+            <div class="card"></div>
+            <div class="card"></div>
+        </div>
+         <span>
+            <p>
+                
+            Start Typing to check strength</p>
+            </span>
+         
+          <div class="pw-reqs">
+           
+            <div class="pw-req"><i class="fas fa-circle"></i> At least 5 characters</div>
+            <div class="pw-req"><i class="fas fa-circle"></i> One uppercase letter</div>
+            <div class="pw-req"><i class="fas fa-circle"></i> One number</div>
+            <div class="pw-req"><i class="fas fa-circle"></i> One special character</div>
+          </div>
+        
+             
+           
+         
+         <div class="button-sign">
+    
+        <button type="submit"> <i class="fa-solid fa-right-to-bracket"></i>   Sign In</button>
+        
+        </div>
+        <div class="lines">
+        <div class="hr-1">
+        <hr>
+        </div> 
+        <h1>or</h1>
+         <div class="hr-2">
+        <hr>
+        </div>
+        </div>
+        <div class="application">
+         <button type="submit"><i class="fa-solid fa-file-lines"></i>Students Application</button>
+         </div>
+         <h2><i class="fa-solid fa-key"></i>Forgot your Password?</h2>
+         
+
+    </form>
+    </div>
+</body>
+</html>

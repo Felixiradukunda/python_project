@@ -1,0 +1,63 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    
+</head>
+<body>
+    <div class="col-4  container  d-flex justify-content-center align-items-center min-vh-100">
+        <div class="card shadow-lg border-2 bg-default mt-4"  style="max-width:500px; padding:20px;  width:100%;">
+            <div class=" rounded-2  bg-success text-white text-center py-3 px-2">
+    <h6 class="mb-0">Display Grades Based on Student Marks</h6>
+    </div>
+    <div class="mb-2">
+        <label class="form-label fw-bold" for="Math">Math</label>
+    <input class="form-control border border-secondary" type="number" id="Math" placeholder="Enter marks Math here.." required>
+    </div>
+      <div class="mb-2">
+        <label class="form-label fw-bold" for="Chemistry">Chemistry</label>
+    <input class="form-control border border-secondary" type="number"  id="Chem" placeholder="Enter marks Chemistry here.." required>
+</div>
+<div class="mb-2">
+        <label class="form-label fw-bold" for="French">French</label>
+    <input class="form-control border border-secondary" type="number"  id="French" placeholder="Enter marks French here.." required>
+</div>
+    <div class="mb-2 ">
+        <label class="form-label fw-bold" for="English">English</label>
+    <input class="form-control border border-secondary" type="number"  id="English" placeholder="Enter marks English here.." required>
+    </div>
+    <button class="btn btn-success btn-block col-12 py-2 my-3 fw-bold" onclick="calculate()">CHECK</button> 
+    <h6 class="card-header rounded-2 bg-success text-white text-center py-3 px-2" id="result">Grades Based on Average</h6>
+    
+    </div>
+    </div>
+    <script>
+function calculate(){
+    
+   let module1=Number(document.getElementById('Math').value);
+    let module2=Number(document.getElementById('Chem').value);
+   let  module3=Number(document.getElementById('French').value);
+    let module4=Number(document.getElementById('English').value);
+    let sum=module1+module2+module3+module4;
+    let avg=sum/4;
+    document.getElementById('result').innerHTML=sum;
+    document.getElementById('result').style.fontweight='bold';
+    if(avg >=80 && avg<=100){
+        document.getElementById('result').innerText="Your Grade is  A "+ " "+ "  Average:"+" "+avg;
+
+    }else if(avg >=60 && avg <=79){
+        document.getElementById('result').innerText="Your Grde is B  "+ "  " +"  Average:"+" "+avg;
+    }else if(avg >=50 && avg <=69){
+        document.getElementById('result').innerText="Your Grde is C  "+ " "+" Average:"+" "+avg;
+    }else{
+        document.getElementById('result').innerText="Your Grade is Deserve to Fail  "+ " "+"  Average:" +" "+avg;
+    }
+    
+    
+}
+
+    </script>
+</body> 
+</html>

@@ -1,0 +1,10 @@
+SELECT
+students.full_name,
+courses.course_name,
+marks.type,
+marks.marks
+FROM students
+JOIN marks
+ON students.student_id=marks.student_id
+JOIN courses
+ON courses.course_id=marks.course_id;

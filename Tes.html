@@ -1,0 +1,62 @@
+
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Addition</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+    <div class="container col-8" >
+<h1 class="text-success">Additon and Mulitplication</h1>
+
+    <input  id="num1" class="form-control" placeholder="Enter First number here...">
+    <input  id="num2" class="form-control" placeholder="Enter Second number here...">
+    <button  class="btn btn-success" onclick="calculate('+')" >Addition</button>
+    <button  class="btn btn-success" onclick="calculate('*')" >Mulitplication</button>
+    <button  class="btn btn-success" onclick="calculate('/')">Division</button>
+    <button  class="btn btn-success" onclick="calculate('-')">Difference</button>
+    <button  class="btn btn-success" onclick="calculate('%')">Remainder</button>
+    <h2 class=" text-success" id="result">The result will be displayed here:</h2>
+
+</div>
+    <script>
+
+        function calculate(operator){
+        let num1=document.getElementById('num1').value;
+        let num2=document.getElementById('num2').value;
+        let val1=Number(num1);
+        let val2=Number(num2);
+        let outcome=0;
+
+
+        if(operator ==='+'){
+            outcome=val1+val2;
+            document.getElementById('result').innerHTML=outcome;
+
+        }else if(operator === '*'){
+            outcome=val1*val2;
+            document.getElementById('result').innerHTML=outcome;
+        }else if(operator === '/'){
+            outcome=val1/val2;
+            document.getElementById('result').innerHTML=outcome;
+        }else if(operator === '-' ){
+            outcome=val1-val2;
+            document.getElementById('result').innerHTML=outcome;
+        }else if(operator === '%'){
+            outcome=val1 % val2;
+            document.getElementById('result').innerHTML=outcome;
+        }else{
+            document.getElementById("result").innerHTML='invalid operator';
+        }
+
+        }
+
+
+
+
+
+    </script>
+</body>
+</html>

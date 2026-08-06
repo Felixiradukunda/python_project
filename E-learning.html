@@ -1,0 +1,630 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | RP</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        *{
+            margin: 0;
+        }
+       
+
+        .navigation{
+            width:100%;
+            display:flex;
+            height:10vh;
+            background-color:#1077ba;
+            justify-content: space-between;
+            position:sticky;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index:1000; 
+
+
+        }
+        .navigation h1{
+            color: white;
+            font-size:17px;
+            justify-content: space-between;
+            padding: 30px 70px;
+            align-items: center;
+          
+            
+        }
+        .navigation select{
+            background-color: transparent;
+            color: white;
+            border: none;
+            outline: none;
+        }
+        option{
+
+            color: black;
+        }
+        .navigation .right{
+            padding:30px 80px;
+            
+        }
+        .navigation .right a{
+        color: white;
+        text-decoration:none;
+        }
+        .navigation_2{
+            display: flex;
+            justify-content:space-between;
+            padding: 20px 40px;
+            margin-right:150px ;
+            height:9vh;
+            
+        }
+        .navigation_2 a{
+            text-decoration:none;
+            color: #1077ba;
+        }
+         .navigation_2  .right1 select{
+            background-color: transparent;
+            color:black;
+            border: none;
+            outline: none;
+             position:absolute;
+            }
+             
+      .right1 select option{
+      
+        border-radius:10px;
+    
+
+            
+         }
+
+         .navigation_2 .logo img{
+            width: 10vh;
+            height: 8vh;
+            margin-top: -20px;
+            position:sticky;
+           
+           
+         }
+         .cards{
+            display:flex;
+            width:40%;
+            gap: 10px;
+            padding:20px 20px ;
+            margin-top: 5vh;
+         }
+         .card{
+            width:13.5vh;
+            height:7vh;
+            background-color: black;
+            color: white;
+            border-radius: 2px;
+            
+         }
+         .card:hover{
+            background-color: #e2e6ea;
+         }
+         .cards .card p{
+            color: white;
+            text-align:center;
+            padding: 10px;
+            font-weight:bold;
+            font-size: 17px;
+         }
+         .cards select{
+            border: none;
+            outline: none;
+            background-color: black;
+            color:grey;
+            border-radius: 2px;
+            width:15vh;
+            height:7vh;
+            text-align: center;
+            font-size: 17px;
+            font-weight: bold;
+         }
+         .heading{
+            width:40vh;
+            height:20vh;
+            background-color:rgb(35,52,72,0.55);
+            margin-top: -200px;
+            position: absolute;
+            margin-left:95px;
+         }
+          .heading h1{
+            color: white;
+            text-align: center;
+            margin-top: 40px;
+            
+            
+           
+         }
+         .Anywhere{
+            display:flex;
+            width: 100%;
+            height:110vh;
+            background-color: #57a0cf;
+         }
+         .Anywhere .image img{
+            width:75vh;
+            height:90vh;
+            margin-left:-517px;
+            padding: 10px 0px;
+            margin-top: -700px;
+
+            
+         }
+         .Anywhere .paragraph p{
+            width: 45%;
+            padding: 20px 30px;
+            color: white;
+            word-spacing: 5px;
+            font-size: 18px;
+            
+         }
+     .Anywhere .paragraph h1{
+            width: 400px;
+            padding: 40px 50px;
+            color: white;
+         }
+
+
+         .box{
+    width:100%;
+    height:350px;
+    margin-top:-20PX;
+    overflow:hidden;
+    position:relative;
+    display: flex;
+}
+ img{
+    width:100%;
+    position:absolute;
+    left:100%;
+    transition:1s;
+}
+.active{left:0;
+}
+.rotating-boxes{
+    display: flex;
+    margin-left: -410px;
+    padding: 40px 0px;
+    width: 100%;
+    
+}
+.rotating-box1 {
+    
+            
+           width: 510px;
+            height: 410px;
+            background-color:#4294c8;
+            opacity: 0.4;
+            border-radius: 60%;
+            margin-right:-70vh ;
+            margin-top: 10vh;
+            animation-name: halfTurn;
+            animation-duration: 10s;
+            animation-iteration-count: infinite; 
+
+            /* NEW CHANGES HERE: */
+            animation-direction: alternate; /* Plays forward to 180°, then backward to 0° */
+            animation-timing-function: ease-in-out; /* Makes the transition smooth at the turning points */
+        }
+        .rotating-box2 {
+            margin-top:-15px ;
+            width: 510px;
+            height: 410px;
+            background-color:#4294c8;
+           opacity: 0.4;
+            border-radius: 10px;
+            margin-right:-30vh;
+            border-radius: 60%;
+            animation-name: halfTurn;
+            animation-duration: 10s;
+            animation-iteration-count: infinite; 
+
+            /* NEW CHANGES HERE: */
+            animation-direction: alternate; /* Plays forward to 180°, then backward to 0° */
+            animation-timing-function: ease-in-out; /* Makes the transition smooth at the turning points */
+        }
+         @keyframes halfTurn {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(34deg); 
+            }
+        }
+.buttons{
+    position: absolute;
+    display: flex;
+    justify-content: space-between;
+    width: 95%;
+    padding: 20px 15px;
+    margin-top:-400px;
+}
+.buttons button{
+    margin-top: 40vh;
+    border-radius: 100%;
+    width:5vh;
+    height:7vh;
+    border: none;
+}
+.courses{
+    display:flex;
+    gap:25px;  
+    background-color:#f8f8f8;
+    padding: 0px 40px 10px 30px;
+    margin-top: -80px;
+  
+
+    
+
+}
+.courses .line_one{
+width:50%;
+background-color:#ffffff;
+height: 10vh;
+margin-top: 15vh;
+border-radius:7PX;
+padding: 30px 20px;
+width: 100%;
+box-shadow: 0px 2px 5px grey;
+}
+
+.courses .line_one button{
+width:100%;
+height:10vh;
+background-color:transparent;
+border-radius: 10PX;
+border:3px solid #0073e6;
+cursor: pointer;
+
+}
+.courses .line_one button h1{
+    font-size: 20px;
+    font-family:Courier New;
+    
+}
+
+span h1{
+    color: #1077ba;
+    padding: 0px 40px;/*Top/buttom and Right/left*/
+    font-size:30px;
+}
+.footer{
+
+    
+    background:linear-gradient(rgba(15,55,90,0.75),rgba(15,55,90,0.75)),url(Screenshot.png);
+    display:flex;
+    justify-content: space-between;
+    
+    
+   
+    
+   
+    
+}
+.footer ul li{
+    list-style: none;
+}
+.copy{
+    color: #656565;
+    text-align: center;
+    width:100%;
+    background-color: #111111;
+    padding:15px 0px;
+    font-size: 20px;
+
+    
+}
+.footer .logo img{
+    width:35vh;
+    height: 16vh;
+    margin-left: -960px;
+    margin-top: 10vh;
+    position: absolute;
+    
+    
+}
+.footer .uls{
+    display: flex;
+    padding:60px 30px ;
+    color: white;
+    word-spacing:2px;
+   
+
+}
+.footer .uls li{
+    padding: 5px 0px;
+    font-size: 19px;
+    
+
+}
+.uls li a{
+    text-decoration: none;
+    color: white;
+    
+
+}
+.uls ul li a:hover{
+color:#1077ba;
+    
+
+}
+.uls li{
+    text-decoration:underline;
+    font-size: 25px;
+}
+.uls li:hover{
+    color:grey;
+}
+
+
+
+       
+      
+    </style>
+</head>
+<body>
+
+    <div class="navigation">
+        <div class="info">
+        <h1><i class="fas fa-phone"></i> Call us : (250) 791 447 408    E-mail : info@rp.ac.rw</h1>
+        
+        </div>
+        <div class="right">
+        <select name="" id="">
+            <option value="">English(en)</option>
+            <option value="">Francais(fr)</option>
+            <option value="">Kinyarwanda(rw)</option>
+        </select>
+          <a href="">Log in</a>
+          </div>
+    </div>
+
+    <div class="navigation_2">
+        <div class="logo">
+            <img src="RP_logo.jpg" alt="">
+        </div>
+
+
+        <div class="right1">
+            <a href="">Home</a>
+            <select>
+                <option value="">Need help</option>
+                <option value="">Contact Us</option>
+                <option value="">Student Guide</option>
+                <option value="">Teacher Guide</option>
+                <option value="">Support Contact</option>
+                </select>
+        </div>
+    </div>
+
+
+
+
+
+
+<div class="box">
+    <img src="image_1.jpg" class="active">
+    <img src="image_2.jpg">
+    <img src="image _3.jpg">
+    <img src="image _4.jpg" alt="">
+    <img src="image_5.jpg" alt="">
+    <img src="image _6.jpg" alt="">
+    <img src="image_7.jpg" alt="">
+    
+    
+</div>
+<div class="buttons">
+<button onclick="prev()">◀ </button>
+<button onclick="next()">▶</button>
+</div>
+<script>
+let s=document.querySelectorAll("img"),i=0;
+
+function next(){
+    s[i].style.left="-100%";
+    i=(i+1)%s.length;
+    s[i].style.left="100%";
+    setTimeout(()=>s[i].style.left="0",10);
+}
+
+function prev(){
+    s[i].style.left="100%";
+    i=(i-1+s.length)%s.length;
+    s[i].style.left="-100%";
+    setTimeout(()=>s[i].style.left="0",10);
+}
+</script>
+
+    
+    
+        <div class="heading">
+            <h1>RP | eLearning</h1>
+        </div>
+    
+
+    <div class="cards">
+        <div class="card"><p>&#9654; Play</p></div>
+         <div class="card"><p>&#9208; Pause</p></div>
+          <div class="card"><p>&#9209; Stop</p></div>
+          <select name="" id="">
+            <Option>English</Option>
+          </select>
+    </div>
+    
+
+
+
+   <div class="Anywhere">
+
+    <div class="paragraph">
+        <h1>Learn Anytime , Anywhere</h1>
+        <p>Dear students, faculty, staff, and partners,
+
+Welcome to the Rwanda Polytechnic Learning Management System (LMS),
+ our gateway to a modern, flexible, and inspiring learning experience. 
+ This platform opens the door to interactive lessons, collaboration 
+ beyond the classroom, 
+ and resources you can access anytime, anywhere. It reflects our 
+ commitment to academic excellence, 
+ innovation, and preparing graduates who can think critically
+ , create solutions, and lead with confidence.
+
+To our students, this is your space to take charge of
+ your learning journey.
+ Be curious, explore, and challenge yourself.
+
+To our faculty, thank you for embracing technology and transforming 
+learning experiences and outcomes.
+
+Together, let's transform this LMS into a vibrant hub of knowledge,
+ creativity, and collaboration as we begin 
+ an exciting journey toward limitless learning. <br><br>
+
+Dr. Sylvie MUCYO <br><br>
+
+Vice-Chancellor</p>
+    </div>
+    <div class="image">
+        <div class="rotating-boxes">
+
+        <div class="rotating-box1"></div>
+        <div class="rotating-box2"></div>
+        </div>
+        <img src="Students-removebg-preview.png" alt="">
+
+
+    </div>
+   </div> 
+<span><h1>RP Academic Departments </h1></span>
+
+    
+   <div class="courses">
+    <div class="line_one">
+       <button><h1>Agriculture Engineering</h1></button>
+
+    </div>
+    <div class="line_one">
+        <button><h1>Civil Engineering</h1></button>
+    </div>
+   </div>
+   <div class="courses">
+    <div class="line_one">
+       <button><h1>Creative Arts</h1></button>
+
+    </div>
+    <div class="line_one">
+        <button><h1>Forestry</h1></button>
+    </div>
+   </div>
+   <div class="courses">
+    <div class="line_one">
+       <button><h1>Electrical and Electronic Engineering</h1></button>
+
+    </div>
+    <div class="line_one">
+        <button><h1>Hosiptality Management</h1></button>
+    </div>
+   </div>
+   <div class="courses">
+    <div class="line_one">
+       <button><h1>Information and Communication Technology</h1></button>
+
+    </div>
+    <div class="line_one">
+        <button><h1>Mechanic Engineering</h1></button>
+    </div>
+   </div>
+   <div class="courses">
+    <div class="line_one">
+       <button><h1>Mining Engineering</h1></button>
+
+    </div>
+    <div class="line_one">
+        <button><h1>Moodle Training</h1></button>
+    </div>
+   </div>
+
+   <div class="courses">
+    <div class="line_one">
+       <button><h1>Nature Coservation</h1></button>
+
+    </div>
+    <div class="line_one">
+        <button><h1>Tourism</h1></button>
+    </div>
+   </div>
+   <div class="courses">
+    <div class="line_one">
+       <button><h1 >Transiport and Logistics</h1></button>
+
+    </div>
+    <div class="line_one">
+        <button><h1>Veterinary Technology</h1></button>
+    </div>
+   </div>
+   <div class="courses">
+    <div class="line_one">
+       <button><h1>Special Trainings</h1></button>
+
+    </div>
+    <div class="line_one">
+        <button><h1>General Courses</h1></button>
+    </div>
+   </div>
+
+   
+   <div class="courses"  >
+    <div class="line_one">
+       <button><h1>RTTI Courses</h1></button>
+    </div>
+      <div class="line_one" style="background-color: transparent;box-shadow: none;">
+    </div>
+   </div>
+  
+   
+   
+   
+   
+
+   <div class="footer">
+    <div class="logo">
+    <img src="RP_Logo-removebg-preview1.png" alt="">
+    </div>
+    <div class="uls">
+
+    <ul><h1>Info</h1><br><br>
+        <li>Management Information System</li>
+        <li>Rwanda Polytechnic</li>
+        <li>Government Smart Admin System</li>
+        
+    </ul>
+   
+    <ul>
+        <h1>Contact Us</h1><br><br>
+        <li style="text-decoration:none;pointer-events: none;">KK 15 Rd,Kigali</li>
+        <li style="text-decoration:none;pointer-events: none;"><i class="fas fa-phone"></i> Phone:(250) 79144 7408</li>
+        <li style="text-decoration:none;pointer-events: none;cursor: pointer;"><i class="fas fa-envelope"></i> Email: <a style="text-decoration: underline;" href="#">info@rp.ac.rw</a> </li>
+        
+
+    </ul>
+    
+    <ul><h1>Follow Us</h1><br><br>
+        <li><a href="https://www.facebook.com/yourfacebookid"><i class="fab fa-facebook-f"></a></i></li>
+        <li><a href="https://www.youtube.com/@rwandapolytechnic5110"><i class="fab fa-youtube"></a></i></li>
+        <li><i class="fab fa-x"></i></li>
+        
+    </ul>
+
+    </div>
+   </div>
+
+   <div class="copy">&#169; 2025 Rwanda Polytechnic</div>
+   
+
+</body>
+</html>

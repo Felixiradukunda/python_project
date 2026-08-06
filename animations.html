@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Self-Rotating Half Turn</title>
+    <style>
+        body {
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+            margin: 0;
+        }
+
+        .rotating-box1 {
+            position: absolute;
+            width: 350px;
+            height: 500px;
+            background-color: #3498db;
+            opacity: 0.7;
+            border-radius: 10px;
+            border-radius: 60%;
+            
+            animation-name: halfTurn;
+            animation-duration: 15s;
+            animation-iteration-count: infinite; 
+
+            /* NEW CHANGES HERE: */
+            animation-direction: alternate; /* Plays forward to 180°, then backward to 0° */
+            animation-timing-function: ease-in-out; /* Makes the transition smooth at the turning points */
+        }
+         .rotating-box2 {
+           width: 350px;
+            height: 500px;
+              background-color: #3498db;
+              opacity: 0.7;
+            border-radius: 10px;
+            margin-left:-45vh;
+            border-radius: 60%;
+            animation-name: halfTurn;
+            animation-duration: 15s;
+            animation-iteration-count: infinite; 
+
+            /* NEW CHANGES HERE: */
+            animation-direction: alternate; /* Plays forward to 180°, then backward to 0° */
+            animation-timing-function: ease-in-out; /* Makes the transition smooth at the turning points */
+        }
+
+        @keyframes halfTurn {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(50deg); 
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="rotating-box1"></div>
+    <div class="rotating-box2"></div>
+
+</body>
+</html>

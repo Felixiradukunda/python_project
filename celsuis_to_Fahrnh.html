@@ -1,0 +1,79 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Celisuis To Fahrenheit`</title>
+</head>
+<body>
+    <h1 id="c">Coverting Fahrenheit to Celsuis</h1>
+    <input type="number" id="F" placeholder="Enter Fahrenheit here....."><br><br>
+ <button onclick="celsuis()">Change into celsuis</button><br><br>
+    <input type="number" id="C" placeholder="Enter Celsuis here...."><br><br>
+   
+    <button onclick="Fahrenheit()">Change into Fahrenheit</button>
+    <h2 id="result">Where result will be Displayed</h2>
+     <h2 id="resul">Where result will be Displayed</h2>
+    <script>
+
+
+
+
+function celsuis(){
+    let val1=Number(document.getElementById('F').value);
+    let Celisuis=(val1-32)*(5/9);
+    document.getElementById('result').innerText="Celsuis is:" +" "+Celisuis;
+
+}
+function Fahrenheit(){
+    let val2=Number(document.getElementById('C').value);
+    let Fahrenheit=(val2*9/5)+32;
+    document.getElementById('resul').innerText="Fahrenheit is:"+" "+Fahrenheit;
+
+}
+
+let c=document.getElementById('c');
+
+function hide(){
+    c.style.display="none";
+   
+}
+function show(){
+    c.style.display="block";
+}
+
+
+let images=["background.png","adventure.png", "image_1.jpg"];
+let i=0;
+function change(direction){
+    i=i+ direction;
+    if(i >= images.length)i=0;
+    if(i < 0) i=images.length - 1;
+    document.getElementById("slide").src=images[i];
+    
+}
+
+
+
+
+function removeChar(str, position) {
+return str.slice(0, position) + str.slice(position + 1);
+}
+let originalText = "JavaScript";
+let result = removeChar(originalText, 4); 
+console.log(result); 
+
+
+    </script>
+    <img id="slide"  width="400" height="250">
+    <br>
+    <button onclick="change(-1)">Previous</button>
+    <button onclick="change(1)">Next</button>
+</body>
+</html>
+
+<button onclick="hide()" >Hide</button>
+<button onclick="show()">Show</button>
+
+    
+
+

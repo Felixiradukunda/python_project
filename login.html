@@ -1,0 +1,114 @@
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+    
+    <style>
+        body{
+            background-color:rgb(229, 229,229);
+        }
+
+        .container{
+            width:300px;
+            height:68vh;
+            background-color:white;
+            border: none;
+            border-radius: 10px;
+            margin: 20px 320px;
+            padding:20px;
+
+
+        }
+        button{
+            background-color:rgb(14, 51,100);
+            border-radius: 7px;
+            color: white;
+            cursor: pointer;
+            width: 50px;
+            height: 38px;
+            border: none;
+            padding: 5px;
+            font-size: 11px;
+            margin-top:40px;
+        }
+        form input{
+width: 100%;
+padding: 10px;
+background-color: transparent;
+border-radius:7px;
+border:1px solid  rgba(202 199 199);
+outline-color:red;
+margin-top:20px;
+
+        }
+        h1,p{
+text-align: center;
+font-weight: bold;
+        }
+        input[type=checkbox]{
+           position:absolute;
+          margin-left:-760px;
+          margin-top: 12px;
+           
+        } 
+       h2{
+        
+        font-size: 12px;
+        margin-top:20px;
+        color:DodgerBlue;
+
+
+       }
+        h3{
+            margin-left: 15px;
+            margin-top:14px;
+            font-size: 12px;
+            
+        }
+        input:hover{
+            background-color:rgb(229, 229,229); ;
+        }
+        i{
+            position: absolute;
+            font-size: 14px;
+            margin-top:-29px ;
+            margin-left:240px;
+            
+
+        }
+        h2:hover{
+            text-decoration: underline;
+            color:rgb(14, 51,100);
+            cursor: pointer;
+            
+        }
+    </style>
+       
+</head>
+<body>
+    <div class="container">
+    <form action="">
+        <h1>RP AIS</h1> 
+        <P>Sign to access your profile</P>
+        <input type="text" placeholder="Email">
+        <i class="glyphicon glyphicon-envelope"></i>
+        <input type="password" placeholder="Password" id="pass">
+         <i class="glyphicon glyphicon-lock"></i>
+       <input type="checkbox" id="check"><h3>Show Password</h3>
+        <button type="submit">Sign In</button>
+        <h2>Forgot Password?</h2>
+    </form>
+    </div>
+    
+
+    <script>
+        document.getElementById('check').onlcick=function(){
+        document.getElementById('pass').type=this.checked?"text":"password";
+        }
+    </script>
+    
+</body>
+</html>
